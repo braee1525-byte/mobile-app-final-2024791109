@@ -8,9 +8,14 @@ class MealService {
   static const String baseUrl =
       'https://www.themealdb.com/api/json/v1/1';
 
+  final http.Client _client;
+
+  MealService({http.Client? client})
+      : _client = client ?? http.Client();
+
   // Get all categories
   Future<List<Category>> getCategories() async {
-    final response = await http.get(
+    final response = await _client.get(
       Uri.parse('$baseUrl/categories.php'),
     );
 
@@ -27,7 +32,7 @@ class MealService {
 
   // Get meals by category
   Future<List<Meal>> getMealsByCategory(String category) async {
-    final response = await http.get(
+    final response = await _client.get(
       Uri.parse('$baseUrl/filter.php?c=$category'),
     );
 
@@ -44,8 +49,10 @@ class MealService {
 
   // Search meals
   Future<List<Meal>> searchMeals(String query) async {
-    final response = await http.get(
-      Uri.parse('$baseUrl/search.php?s=${Uri.encodeComponent(query)}'),
+    final response = await _client.get(
+      Uri.parse(
+        '$baseUrl/search.php?s=${Uri.encodeComponent(query)}',
+      ),
     );
 
     if (response.statusCode == 200) {
@@ -61,7 +68,7 @@ class MealService {
 
   // Get meal details
   Future<Meal?> getMealDetails(String id) async {
-    final response = await http.get(
+    final response = await _client.get(
       Uri.parse('$baseUrl/lookup.php?i=$id'),
     );
 
