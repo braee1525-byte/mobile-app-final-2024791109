@@ -123,9 +123,22 @@ class _SearchScreenState extends State<SearchScreen> {
                     )
                   : errorMessage != null
                       ? Center(
-                          child: Text(
-                            errorMessage!,
-                            textAlign: TextAlign.center,
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Text(
+                                errorMessage!,
+                                textAlign: TextAlign.center,
+                              ),
+                              if (searchController.text.trim().isNotEmpty &&
+                                  hasSearched) ...[
+                                const SizedBox(height: 12),
+                                ElevatedButton(
+                                  onPressed: searchMeals,
+                                  child: const Text('Retry'),
+                                ),
+                              ],
+                            ],
                           ),
                         )
                       : meals.isEmpty
