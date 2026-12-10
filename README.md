@@ -1,17 +1,70 @@
-# flutter_application_1
+# FlavorHub – Recipe Explorer App
 
-A new Flutter project.
+## Student Information
+- Student Name: Rai Bina
+- Student ID: 2024791109
+- Course: Mobile App Design
+- Semester: 3rd grade
 
-## Getting Started
+## Project Description
+FlavorHub is a Flutter-based mobile recipe application that helps users discover and explore different recipes. Users can browse meals by category, search for recipes, view detailed cooking instructions, and save their favorite meals.
 
-This project is a starting point for a Flutter application.
+Recipe information is retrieved from TheMealDB API.
 
-A few resources to get you started if this is your first Flutter project:
+## Main Features
+- Browse recipes by category.
+- View meal images and names.
+- Search for meals.
+- View detailed recipe information.
+- See ingredients and measurements.
+- Read cooking instructions.
+- Add and remove favorite recipes.
+- Save favorites locally on the device.
+- Bottom navigation for Home, Search, and Favorites.
+- Loading indicators and error handling.
+- About screen with student information and photo.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Technologies Used
+- Flutter
+- Dart
+- TheMealDB API
+- HTTP package
+- Shared Preferences
+- Material UI
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+
+### Home Screen
+![Home Screen](screenshots/home.png)
+
+### Search Screen
+![Search Screen](screenshots/search.png)
+
+### Favorites Screen
+![Favorites Screen](screenshots/favorite.png)
+
+## How to Run the Project
+
+1. Install Flutter SDK.
+2. Install Android Studio or VS Code.
+3. Clone this repository:
+
+   `git clone https://github.com/braee1525-byte/mobile-app-final-2024791109.git`
+
+4. Open the project folder.
+5. Run:
+
+   `flutter pub get`
+
+6. Start an Android emulator.
+7. Run the application:
+
+   `flutter run`
+
+## API
+Recipe data is provided by TheMealDB:
+
+https://www.themealdb.com/api.php
+
+## App Name
+**FlavorHub – Discover, Explore and Enjoy Recipes!**
