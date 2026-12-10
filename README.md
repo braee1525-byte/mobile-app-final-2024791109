@@ -31,6 +31,8 @@ Recipe information is retrieved from TheMealDB API.
 - HTTP package
 - Shared Preferences
 - Material UI
+- Flutter Version: 3.50.1 (stable)
+- Dart Version: 3.14.0
 
 ## Screenshots
 
