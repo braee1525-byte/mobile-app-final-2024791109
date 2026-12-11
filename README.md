@@ -24,6 +24,9 @@ Recipe information is retrieved from TheMealDB API.
 - Loading indicators and error handling.
 - About screen with student information and photo.
 
+## Optional Extensions Implemented
+- Pull-to-refresh on the Home screen to reload recipe categories.
+
 ## Technologies Used
 - Flutter
 - Dart
