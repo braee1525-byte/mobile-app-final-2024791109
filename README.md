@@ -4,7 +4,7 @@
 - Student Name: Rai Bina
 - Student ID: 2024791109
 - Course: Mobile App Design
-- Semester: 3rd grade
+- Semester: 2026-2
 
 ## Project Description
 FlavorHub is a Flutter-based mobile recipe application that helps users discover and explore different recipes. Users can browse meals by category, search for recipes, view detailed cooking instructions, and save their favorite meals.

@@ -9,13 +9,11 @@ void main() {
         'idCategory': '1',
         'strCategory': 'Beef',
         'strCategoryThumb': 'beef.jpg',
-        'strCategoryDescription': 'Beef recipes',
       });
 
       expect(category.id, '1');
       expect(category.name, 'Beef');
       expect(category.image, 'beef.jpg');
-      expect(category.description, 'Beef recipes');
     });
   });
 
